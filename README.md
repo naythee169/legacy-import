@@ -39,7 +39,7 @@ docker-compose up --build
 Type these commands to test the system
 
 ### 1. CREATE: Bulk CSV Import
-Uploads a CSV file for background processing.
+Uploads a CSV file for background processing. Remember to replace the file path with your own file path
 
 ```curl -X POST -F "file=@/path/to/file.csv" http://localhost:3000/api/imports```
 
