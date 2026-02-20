@@ -1,0 +1,6 @@
+full_name,email,date_of_birth,timezone
+John Doe,john@example.com,1990-05-15,America/New_York
+Jane Smith,jane@example.com,1985-08-22,Europe/London
+Invalid Date User,bad-date@test.com,2050-01-01,America/Los_Angeles
+Duplicate Email User,john@example.com,1992-11-10,UTC
+Missing Name User,,1995-03-30,Asia/Tokyo
